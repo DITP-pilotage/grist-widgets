@@ -35,7 +35,9 @@ n'afficher qu'une semaine). Un clic sur une zone sélectionne la ligne correspon
 Les deux widgets partagent `shared/` : le code de la carte (`carte.js`, `carte.css`), la police
 Marianne extraite du [DSFR](https://github.com/GouvernementFR/dsfr) (`shared/dsfr/`) et les fonds de
 carte GeoJSON (`shared/geo/`, repris de [ces gists](https://gist.github.com/rthoyer)). Le rendu utilise
-[D3](https://d3js.org/).
+[D3](https://d3js.org/) 7.9.2, fourni dans `shared/vendor/` (licence ISC dans `d3.LICENSE`) plutôt que
+chargé depuis un CDN : la version est figée et aucune requête ne part vers un tiers. Pour mettre à
+jour D3, remplacer `shared/vendor/d3.min.js` par le `dist/d3.min.js` du paquet npm `d3`, dans une PR.
 
 ## Déploiement (GitHub Pages)
 
